@@ -1,0 +1,26 @@
+# Local pairing keys & secrets (NEVER commit)
+nico_pairing.json
+oracle_capture.json
+.env
+.env.*
+
+# Downloaded clips, thumbnails, exports & packet captures
+nico_downloads/
+*.mp4
+*.jpg
+*.jpeg
+*.pcap
+*.pcapng
+*.log
+
+# Third-party compatibility asset & reference checkout (fetch directly from Malibu)
+ProofVM.bin
+malibu_ref/
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db
